@@ -37,4 +37,5 @@ Use add blocker to avoid malicious pop ups and code injections. Maybe also disab
 - Check windows logs
 - Use "On demand" Antivirus Software
 - Turn off network
-- Restart PC (though malicious threats can put things in startup)
+- Restart PC (though malicious threats can put things in auto start)
+- Instead of booting normally booting into safe boot is often good
