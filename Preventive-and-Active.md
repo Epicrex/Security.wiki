@@ -31,3 +31,7 @@ Use at least 16 digit password with a variety of symbols, numbers, letters and c
 
 ### Use Add Blocker
 Use add blocker to avoid malicious pop ups and code injections. Maybe also disable java script but this will break some website java script features
+
+# Hunting possible threats
+- Use task manager(Process tab, Performance tab and Details tab)
+- Check windows logs
