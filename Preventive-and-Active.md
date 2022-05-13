@@ -35,3 +35,4 @@ Use add blocker to avoid malicious pop ups and code injections. Maybe also disab
 # Hunting possible threats
 - Use task manager(Process tab, Performance tab and Details tab)
 - Check windows logs
+- Use "On demand" Antivirus Software
