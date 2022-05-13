@@ -39,3 +39,4 @@ Use add blocker to avoid malicious pop ups and code injections. Maybe also disab
 - Turn off network
 - Restart PC (though malicious threats can put things in auto start)
 - Instead of booting normally booting into safe boot is often good
+- Booting into another OS on another drive connected to the pc, and there removing the threat on the windows system
