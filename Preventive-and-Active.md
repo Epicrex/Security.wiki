@@ -36,3 +36,5 @@ Use add blocker to avoid malicious pop ups and code injections. Maybe also disab
 - Use task manager(Process tab, Performance tab and Details tab)
 - Check windows logs
 - Use "On demand" Antivirus Software
+- Turn off network
+- Restart PC (though malicious threats can put things in startup)
