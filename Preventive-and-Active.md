@@ -32,6 +32,8 @@ Or Two factor authentication is essential and makes leaked passwords not that mu
 
 
 ### Check URL/Domain Name
+- URL's can have letters flipped and be a complete clone of the real page. As well as different URL's the domain name can also be different.
+- Use bookmarks instead of searching sites through google.
 
 ### Use Add Blocker
 Use add blocker to avoid malicious pop ups and code injections. Maybe also disable java script but this will break some website java script features
