@@ -25,7 +25,11 @@ This is software the user triggers either because he thinks its a good time to d
 
 # Account Level
 ### Strong password
-Use at least 16 digit password with a variety of symbols, numbers, letters and capitalized letters
+Use at least 16 digit password with a variety of symbols, numbers, letters and capitalized letters. Password managers make this allot easier, I recommend Bitwarden. It's also important to know which passwords are the most important. The number one most important password is the email account password followed by the recovery email account password another essential password is that for the password manager. Keep these passwords strong and maybe not digital as well keeping multiple backups of them.
+
+### Use 2FA
+Or Two factor authentication is essential and makes leaked passwords not that much of a threat. The best 2FA options are 2FA apps followed by email followed by SMS. SMS is the least safe of these three because through social engineering the phone company can be tricked.
+
 
 ### Check URL/Domain Name
 
