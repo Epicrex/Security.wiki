@@ -13,7 +13,7 @@ Use a strong password, devices have remember network password so you won't have 
 If you mostly only use LAN maybe thing about configuring the router to only use LAN
 
 # Device Level
-### Updating 
+### Updates
 Always get newest updates of operation system and try to generally keep everything up to date.
 
 ### "On the hunt" Antivirus Software
