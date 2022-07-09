@@ -1,7 +1,7 @@
 # Network Level Security
 
 ### MAC Filters
-Use mac whitelists to avoid unwanted devices getting into the network.
+Use mac whitelists to avoid unwanted devices getting into the network. (Note that this is simply a hurdle and can by bypassed)
 
 ### Guest Network
 Create a separate guest network, so you can better monitor what goes on in the main network. This also helps putting in place stricter security measurements without annoying guests.
@@ -10,7 +10,7 @@ Create a separate guest network, so you can better monitor what goes on in the m
 Use a strong password, devices have remember network password so you won't have to enter the password often anyway.
 
 ### Only LAN
-If you mostly only use LAN maybe think about configuring the router to only use LAN.
+If you mostly only use LAN maybe think about configuring the router to only use LAN, this makes it nearly impossible for the network to be hacked
 
 ### WPA 3 personal vs WPA enterprise
 WPA 3 is a protocol used for the user to login to a network. WPA 3 personal makes a network have one password for every user. WPA 3 enterprise uses a radio server to have a separate login password an username for every user
