@@ -41,7 +41,7 @@ Or Two factor authentication is essential and makes leaked passwords not that mu
 ### Use Add Blocker
 Use add blocker to avoid malicious pop ups and code injections. Maybe also disable java script but this will break some website java script features
 
-# Hunting for possible threats
+# Hunting For Possible Threats
 - Use task manager(Process tab, Performance tab and Details tab)
 - Check windows logs
 - Use "On demand" Antivirus Software
