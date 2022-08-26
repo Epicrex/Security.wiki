@@ -10,10 +10,10 @@ Create a separate guest network, so you can better monitor what goes on in the m
 Use a strong password, devices have remember network password so you won't have to enter the password often anyway.
 
 ### Only LAN
-If you mostly only use LAN maybe think about configuring the router to only use LAN, this makes it nearly impossible for the network to be hacked
+If you mostly only use LAN maybe think about configuring the router to only use LAN, this makes it nearly impossible for the network to be infiltrated.
 
 ### WPA 3 personal vs WPA enterprise
-WPA 3 is a protocol used for the user to login to a network. WPA 3 personal makes a network have one password for every user. WPA 3 enterprise uses a radio server to have a separate login password an username for every user
+WPA 3 is a protocol used for the user to login to a network. WPA 3 personal makes a network have one password for every user. WPA 3 enterprise uses a radio server to have a separate login password an username for every user.
 
 ### Hide Network SSID
 Hiding the network SSID will make the network not appear when looking for networks and needs to be added by hand with the SSID. This is a double edges sword, it make it harder for the average person to find the network but those who know what they're doing will still be able to find hidden SSID networks. What makes this potentially dangerous is that those who find it will be very interested to try to penetrate the network, because it seems like a high value target that is trying to protect something. Not standing out of the crowd is most often the best.
